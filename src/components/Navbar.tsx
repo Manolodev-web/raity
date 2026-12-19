@@ -1,4 +1,5 @@
 import { ShieldCheck, Globe, ArrowUpRight } from 'lucide-react';
+import { RaityLogo } from './RaityLogo';
 
 interface NavbarProps {
   onOpenRfq: (mode: 'buyer' | 'supplier') => void;
@@ -35,38 +36,8 @@ export function Navbar({ onOpenRfq }: NavbarProps) {
 
       {/* Main Navigation */}
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <a href="#inicio" className="flex items-center gap-3 group">
-          {/* Geometric SVG Mark - No Emojis */}
-          <div className="flex h-10 w-10 items-center justify-center rounded-md bg-raity-teal shadow-xs transition-colors group-hover:bg-raity-forest">
-            <svg
-              viewBox="0 0 32 32"
-              fill="none"
-              className="h-6 w-6"
-              aria-hidden="true"
-            >
-              <path
-                d="M5 23L12 10L17.5 18.5L22 12.5L27 23H5Z"
-                stroke="#EBCF88"
-                strokeWidth="2"
-                strokeLinejoin="round"
-              />
-              <circle cx="22" cy="8" r="2.2" fill="#899D18" />
-              <path
-                d="M5 26.5H27"
-                stroke="#899D18"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-              />
-            </svg>
-          </div>
-          <div className="flex flex-col">
-            <span className="text-lg font-extrabold tracking-tight text-raity-teal leading-none">
-              RAITY <span className="font-semibold text-raity-forest">BOLIVIA</span>
-            </span>
-            <span className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-raity-earth">
-              Agro-Commodities B2B
-            </span>
-          </div>
+        <a href="#inicio" className="flex items-center transition-opacity hover:opacity-90">
+          <RaityLogo variant="light" />
         </a>
 
         <nav className="hidden items-center gap-7 text-sm font-medium text-raity-teal/85 md:flex">

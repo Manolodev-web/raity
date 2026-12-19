@@ -1,13 +1,13 @@
+import { RaityLogo } from './RaityLogo';
+
 export function Footer() {
   return (
     <footer className="bg-[#122427] text-white/80">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 border-b border-white/10 pb-10 md:grid-cols-4">
           <div className="md:col-span-2">
-            <div className="text-lg font-extrabold tracking-tight text-white">
-              RAITY <span className="text-raity-gold">BOLIVIA</span>
-            </div>
-            <p className="mt-2 max-w-md text-xs leading-relaxed text-white/65">
+            <RaityLogo variant="dark" size="sm" />
+            <p className="mt-3 max-w-md text-xs leading-relaxed text-white/65">
               Plataforma tecnologica B2B para la comercializacion internacional de materias
               primas agricolas bolivianas con precios de referencia, valoracion tecnica de
               laboratorio, red exportadora y liquidacion segura.
