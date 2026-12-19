@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-raity-teal: #1B3337;
+  --color-raity-earth: #593B29;
+  --color-raity-olive: #899D18;
+  --color-raity-forest: #4C5F0C;
+  --color-raity-gold: #EBCF88;
+  --color-raity-bg: #F8F7F4;
+  --color-raity-border: #E2E0D8;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
