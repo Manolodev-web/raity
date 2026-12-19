@@ -145,7 +145,7 @@ export const PRODUCT_LOTS: ProductLot[] = [
     moqTons: 10,
     incoterm: 'FOB Arica',
     moisturePct: '6.8%',
-    labMetricLabel: 'Fermentacion / Cadmio',
+    labMetricLabel: 'Ferm. / Cadmio',
     labMetricValue: '86% / 0.28 ppm',
     agroecologicalScore: 96,
     certifications: ['USDA Organic', 'EU Organic', 'EUDR Trazable', 'Fair Trade'],

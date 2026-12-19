@@ -37,14 +37,14 @@ export function Hero({ onOpenRfq }: HeroProps) {
             </div>
 
             <h1 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12]">
-              Infraestructura B2B para la exportacion de materias primas agricolas de Bolivia
+              Infraestructura B2B para la exportación de materias primas agrícolas de Bolivia
             </h1>
 
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-[17px]">
               Conectamos a productores, asociaciones y procesadoras certificadas con
               compradores industriales e importadores internacionales. Valore cada lote de
-              quinua real, cacao nativo, cafe de altura, castana y amaranto con analisis de
-              laboratorio, precios de referencia y liquidacion protegida.
+              quinua real, cacao nativo, café de altura, castaña y amaranto con análisis de
+              laboratorio, precios de referencia y liquidación protegida.
             </p>
 
             {/* Primary CTAs */}
@@ -61,7 +61,7 @@ export function Hero({ onOpenRfq }: HeroProps) {
                 onClick={() => onOpenRfq('buyer')}
                 className="inline-flex items-center gap-2 rounded-md border border-white/25 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-raity-gold/60 hover:bg-white/10"
               >
-                Solicitar Cotizacion (RFQ)
+                Solicitar Cotización (RFQ)
               </button>
             </div>
 

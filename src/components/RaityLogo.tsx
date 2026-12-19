@@ -20,7 +20,11 @@ export function RaityLogo({
   const textSize = size === 'sm' ? 'text-xl' : 'text-[23px]';
 
   return (
-    <div className="inline-flex items-center gap-2.5 select-none">
+    <div
+      className="inline-flex items-center gap-2.5 select-none shrink-0"
+      role="img"
+      aria-label="Raity Bolivia · Agro-Commodities"
+    >
       {/* Sweeping R with leaf bowl & agricultural furrow terraces */}
       <svg
         viewBox="0 0 120 112"
@@ -86,7 +90,7 @@ export function RaityLogo({
       </svg>
 
       {/* Wordmark "Raity" with leaf dot on "i" */}
-      <div className="flex flex-col leading-none">
+      <div className="flex flex-col leading-none" aria-hidden="true">
         <div
           className={`flex items-baseline font-extrabold tracking-tight ${textSize}`}
           style={{ color: wordColor }}
